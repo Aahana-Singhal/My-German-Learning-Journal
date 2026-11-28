@@ -1,0 +1,107 @@
+
+
+body {
+    background-color: #f5f0dc;
+    margin: 0;
+    padding: 30px;
+}
+
+.heading-card {
+    background-color: black;
+    color: gold;
+    text-align: center;
+    padding: 20px;
+    border-radius: 20px;
+    width: 60%;
+    margin: 20px auto 40px auto;
+    border: 2px solid gold;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+
+.card {
+    background-color: black;
+    color: gold;
+    padding: 30px;
+    border-radius: 20px;
+    border: 2px solid gold;
+    width: 300px;
+    box-sizing: border-box;
+    text-align: center;
+    box-shadow: 0 4px 15px grey;
+    transition: transform 0.4s ease;
+}
+
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+
+.card input {
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid gold;
+    background-color: grey;
+    color: white;
+    width: 80%;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+
+.card input::placeholder {
+    color: white;
+}
+
+.card input::-webkit-inner-spin-button,
+.card input::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.card input[type="number"] {
+    -moz-appearance: textfield;
+    appearance: textfield;
+}
+
+.card a {
+    display: inline-block;
+    background-color: gold;
+    color: black;
+    text-decoration: none;
+    padding: 12px 18px;
+    border-radius: 10px;
+    margin-top: 20px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.card a:hover {
+    background-color: white;
+    color: black;
+    transform: scale(1.05);
+}
+
+
+@media (max-width: 700px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .heading-card {
+        width: 85%;
+    }
+}
